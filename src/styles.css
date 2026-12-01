@@ -1,0 +1,100 @@
+:root {
+  --amarillo-pastel: #fff1b8;
+  --amarillo-suave: #fff8dc;
+  --amarillo-intenso: #f7dc6f;
+  --blanco: #ffffff;
+  --texto: #4a3f1d;
+  --borde: #f1e3a6;
+}
+
+body {
+  background-color: var(--blanco);
+  color: var(--texto);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.navbar.navbar-dark.bg-dark {
+  background-color: var(--amarillo-pastel) !important;
+  border-bottom: 1px solid var(--borde);
+  padding: 0.6rem 1.25rem;
+  --bs-navbar-color: var(--texto);
+  --bs-navbar-hover-color: #2f2712;
+  --bs-navbar-active-color: #2f2712;
+  --bs-navbar-brand-color: var(--texto);
+  --bs-navbar-brand-hover-color: #2f2712;
+}
+
+.navbar .navbar-brand {
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.navbar .nav-link {
+  border-radius: 999px;
+  padding: 0.35rem 0.9rem;
+  margin-left: 0.25rem;
+}
+
+.navbar .nav-link.active {
+  background-color: var(--blanco);
+  font-weight: 600;
+}
+
+.btn-success,
+.btn-primary,
+.btn-warning {
+  --bs-btn-color: var(--texto);
+  --bs-btn-bg: var(--amarillo-intenso);
+  --bs-btn-border-color: var(--amarillo-intenso);
+  --bs-btn-hover-color: var(--texto);
+  --bs-btn-hover-bg: #f2d255;
+  --bs-btn-hover-border-color: #f2d255;
+  --bs-btn-active-color: var(--texto);
+  --bs-btn-active-bg: #eec944;
+  --bs-btn-active-border-color: #eec944;
+  --bs-btn-disabled-color: #8a7c4d;
+  --bs-btn-disabled-bg: var(--amarillo-suave);
+  --bs-btn-disabled-border-color: var(--borde);
+  border-radius: 999px;
+}
+
+.btn-secondary {
+  --bs-btn-color: var(--texto);
+  --bs-btn-bg: var(--blanco);
+  --bs-btn-border-color: var(--borde);
+  --bs-btn-hover-color: var(--texto);
+  --bs-btn-hover-bg: var(--amarillo-suave);
+  --bs-btn-hover-border-color: var(--amarillo-intenso);
+  --bs-btn-active-color: var(--texto);
+  --bs-btn-active-bg: var(--amarillo-pastel);
+  --bs-btn-active-border-color: var(--amarillo-intenso);
+  border-radius: 999px;
+}
+
+.form-control,
+.form-select {
+  border-color: var(--borde);
+  border-radius: 0.6rem;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--amarillo-intenso);
+  box-shadow: 0 0 0 0.2rem rgba(247, 220, 111, 0.35);
+}
+
+.form-label {
+  color: var(--texto);
+  font-weight: 500;
+}
+
+.table {
+  --bs-table-striped-bg: var(--amarillo-suave);
+  --bs-table-hover-bg: var(--amarillo-pastel);
+  --bs-table-color: var(--texto);
+  --bs-table-border-color: var(--borde);
+}
+
+hr {
+  color: var(--amarillo-intenso);
+}

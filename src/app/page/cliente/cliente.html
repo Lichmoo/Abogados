@@ -1,0 +1,31 @@
+<app-menu [activo]="2"></app-menu> 
+<div class="container"> 
+    @if(lista){ 
+        <div class="d-flex justify-content-end"> 
+            <button class="btn btn-success" (click)="mostrar()">Nuevo</button> 
+        </div>     
+        <hr> 
+        <!-- Mensaje de Confirmación / Error --> 
+        @if (mensaje()) { 
+        <div [class]="mensaje()?.tipo"> {{ mensaje()?.texto }}  </div> 
+        } 
+        <!-- Definición de las acciones exclusivas para esta tabla --> 
+        <ng-template #misAcciones let-persona>                    
+        </ng-template> 
+         <app-tabla  
+            [data]="data()"  
+            [columns]="columnas" 
+            [actionTemplate]="misAcciones"> 
+        </app-tabla> 
+    }@else{ 
+        <div class="d-flex justify-content-start"> 
+            <button class="btn btn-primary" (click)="mostrar()">Regresar</button> 
+        </div> 
+        <hr> 
+    } 
+</div>
+
+ <app-formulario
+  [fields]="camposCliente"
+  (submitForm)="guardarCliente($event)">
+</app-formulario>

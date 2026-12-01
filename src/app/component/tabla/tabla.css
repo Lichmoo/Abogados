@@ -1,0 +1,16 @@
+table {
+    width: 90%;
+    max-width: 1000px;
+    margin: 1.5rem auto;
+}
+
+thead th {
+    background-color: #fff1b8 !important; /* amarillo pastel */
+    color: #4a3f1d !important;            /* marrón suave para el texto */
+    border-bottom: 2px solid #f7dc6f !important;
+}
+
+th, td {
+    text-align: center;
+    vertical-align: middle;
+}

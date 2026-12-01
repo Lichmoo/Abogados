@@ -1,0 +1,47 @@
+<app-menu [activo]="3"></app-menu>
+
+
+<div class="container mt-3">
+
+    @if (mensaje()) {
+    <div [class]="mensaje()?.tipo">{{ mensaje()?.texto }}</div>
+    }
+  @if (vista === 'lista') {
+    <div class="d-flex justify-content-end gap-2">
+      <button class="btn btn-primary" (click)="cambiarVista('asignar')">Asignar Abogado</button>
+      <button class="btn btn-success" (click)="cambiarVista('nuevo')">Nuevo Caso</button>
+    </div>
+    <hr>
+
+    @if (mensaje()) {
+      <div [class]="mensaje()?.tipo">{{ mensaje()?.texto }}</div>
+    }
+
+    <app-tabla
+      [data]="data()"
+      [columns]="columnas">
+    </app-tabla>
+
+  } @else if (vista === 'nuevo') {
+    <div class="d-flex justify-content-start">
+      <button class="btn btn-secondary" (click)="cambiarVista('lista')">Regresar</button>
+    </div>
+    <hr>
+
+    <app-formulario
+      [fields]="camposCaso()"
+      (submitForm)="guardarCaso($event)">
+    </app-formulario>
+
+  } @else if (vista === 'asignar') {
+    <div class="d-flex justify-content-start">
+      <button class="btn btn-secondary" (click)="cambiarVista('lista')">Regresar</button>
+    </div>
+    <hr>
+
+    <app-formulario
+      [fields]="camposAsignacion()"
+      (submitForm)="guardarAsignacion($event)">
+    </app-formulario>
+  }
+</div>
