@@ -32,7 +32,7 @@ guardarCaso(datos: any): Observable<any> {
   }
 
   asignarAbogadoCaso(datos: any): Observable<any> {
-    return this.http.post(this.despachoUrl + 'casos_abogado', datos);
+    return this.http.post(this.despachoUrl + 'casos_abogados', datos);
   }
  
 } 
